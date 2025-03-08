@@ -1,0 +1,129 @@
+body{
+    background-color: #131313;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    color: wheat;
+}
+
+.spacer{
+    padding-bottom: 100px;
+}
+.time{
+    width: 150px;
+    margin: auto;
+    height: 40px;
+    background-color: #414141;
+    text-align: center;
+    vertical-align: middle;
+    padding-top: 15px;
+    border-radius: 200px;
+    font-size: larger;
+}
+.button{
+    height: 30px;
+    border-radius: 10px;
+    box-shadow: none;
+    color: white;
+}
+.text{
+    width: 150px;
+    margin: auto;
+    height: 40px;
+    text-align: center;
+    vertical-align: middle;
+    padding-top: 15px;
+    border-radius: 200px;
+    font-size: larger;
+}
+.text_duration{
+    width: 300px;
+    margin: auto;
+    height: 40px;
+    text-align: center;
+    vertical-align: middle;
+    padding-top: 15px;
+    border-radius: 200px;
+    font-size: larger;
+}
+.control{
+    width: 300px;
+    margin: auto;
+    height: 40px;
+    text-align: center;
+    vertical-align: middle;
+    padding-top: 15px;
+    border-radius: 200px;
+    font-size: larger;
+}
+
+.inputs{
+    border-radius: 50px;
+    padding-left: 15px;
+    height: 20px;
+    width: 60px;
+    background-color: #414141;
+    border-style: none;
+    color: wheat;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.control-buttons{
+    background-color: #414141;
+    color: wheat;
+    height: 30px;
+    width: 30px;
+    
+}
+
+.title{
+    border-radius: 50px;
+    text-align: center;
+    height: 20px;
+    width: 100%;
+    background-color: #131313;
+    border-style: none;
+    color: wheat;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: large;
+}
+
+#sounds{
+    background-color: #414141;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+    border-color: #414141;
+}
+
+#preset{
+    background-color: #414141;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+    border-color: #414141;
+
+}
+
+.blue{
+    background-color: #4F8DB4;
+    border-color: #4F8DB4;
+}
+
+.red{
+    background-color: #221A0E;
+    border-color: #221A0E;
+    border-style: none;
+}
+.grey{
+    background-color: #414141;
+    border-color: #414141;
+    border-style: none;
+}
+.wheat{
+    background-color: wheat;
+    border-color: wheat;
+}
+
+.toggle{
+    background-color: #131313;
+    color: white;
+    border-style: none;
+}

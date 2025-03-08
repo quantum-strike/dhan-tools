@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Timer</title>
+    <link rel="stylesheet" href="index.css">
+    
+    <script src="https://kit.fontawesome.com/01f0b58db1.js" crossorigin="anonymous"></script>
+
+  </head>
+  <body>
+    <div class="spacer"></div>
+    <div class="text" style="font-size: x-large;">
+        <input class="title" type="text" value="Timer" maxlength="15">
+    </div>
+    <div class="time" id="time">
+        00:00
+    </div>
+    <div class="control">
+        <button class="control-buttons" onclick="toggle()"><i class="fa-solid fa-play"></i></button>
+        <button class="control-buttons" onclick="reset()"><i class="fa-solid fa-rotate-left"></i></button>
+
+    </div>
+    <div class="text_duration">
+      <button class="button grey" onclick="quick_actions()">Quick Actions</button>
+      <div id="actions">
+      </div>
+      <br>
+      <button id="menu_toggle" class="button toggle" onclick="menu_toggle()"><i class="fa-solid fa-chevron-up"></i></button>
+      <div id="menu">
+        <form onsubmit="set_timer(event)">
+          <br>
+          <br>
+          <input class="inputs" value="5" type="number" id="min" name="min" min="0" max="60" />
+          : 
+          <input class="inputs" value="00" type="number" id="sec" name="sec" min="0" max="59" />
+          <br>
+          <br>
+          <label for="sounds">Sound: </label>
+          <select name="" id="sounds">
+            <option value="1.m4a">Alarm 1</option>
+            <option value="2.m4a">Radar</option>
+            <option value="">Arpeggio</option>
+          </select>
+          <br>
+          <br>
+          <button class="button grey" type="submit">Set Timer</button>
+        </form>
+    </div>
+        
+    </div>
+    <script src="render.js"></script>
+  </body>
+</html>
